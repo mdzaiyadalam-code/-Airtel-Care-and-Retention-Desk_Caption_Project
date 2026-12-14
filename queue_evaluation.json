@@ -1,0 +1,81 @@
+{
+    "evaluation_name": "subscriber_support_queue_evaluation",
+    "version": "1.0",
+    "description": "Configuration for evaluating and prioritizing the subscriber support ticket queue.",
+    "input": {
+        "tickets_file": "tickets.csv",
+        "ticket_id_column": "ticket_id",
+        "created_at_column": "created_at",
+        "priority_column": "priority",
+        "status_column": "status",
+        "category_column": "category",
+        "assigned_agent_column": "agent_id",
+        "resolution_hours_column": "resolution_hours"
+    },
+    "queue_scope": {
+        "include_statuses": [
+            "Open",
+            "In Progress",
+            "Escalated"
+        ],
+        "exclude_statuses": [
+            "Closed"
+        ],
+        "unassigned_agent_value": null
+    },
+    "priority_weights": {
+        "Urgent": 5,
+        "High": 4,
+        "Medium": 3,
+        "Low": 1
+    },
+    "sla_targets_hours": {
+        "Urgent": 4,
+        "High": 8,
+        "Medium": 24,
+        "Low": 48
+    },
+    "scoring": {
+        "priority_weight": 0.5,
+        "ticket_age_weight": 0.25,
+        "sla_risk_weight": 0.2,
+        "escalation_weight": 0.05,
+        "age_cap_hours": 72,
+        "escalated_bonus": 1.0,
+        "score_scale": "0_to_100",
+        "sort_order": [
+            "evaluation_score_desc",
+            "created_at_asc",
+            "ticket_id_asc"
+        ]
+    },
+    "evaluation_metrics": [
+        "open_ticket_count",
+        "ticket_count_by_priority",
+        "ticket_count_by_status",
+        "average_ticket_age_hours",
+        "oldest_open_ticket_age_hours",
+        "sla_at_risk_count",
+        "sla_breached_count",
+        "escalated_ticket_count",
+        "unassigned_ticket_count",
+        "open_tickets_by_agent"
+    ],
+    "data_quality": {
+        "required_fields": [
+            "ticket_id",
+            "created_at",
+            "priority",
+            "status"
+        ],
+        "unknown_priority_behavior": "Assign lowest priority weight and flag the record.",
+        "invalid_created_at_behavior": "Exclude from age and SLA calculations and flag the record.",
+        "missing_agent_behavior": "Count as unassigned; do not discard the ticket.",
+        "missing_resolution_hours_behavior": "Do not calculate resolution-time metrics for the ticket."
+    },
+    "notes": [
+        "The priority weights and SLA targets are configurable starter assumptions, not confirmed contractual service commitments.",
+        "Use the current project ticket file name; if the source file is ticket_store.json, update input.tickets_file or export it as tickets.csv.",
+        "Calculate ticket age from created_at using the evaluation run timestamp."
+    ]
+}

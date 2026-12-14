@@ -1,0 +1,41 @@
+﻿question_id,question_text,category,suggested_article_id,intent
+Q001,Why is my bill higher this month?,Billing,KB001,Data Usage
+Q002,How can I view my invoice?,Billing,KB002,Data Usage
+Q003,How do I recharge my account?,Recharge,KB003,Network
+Q004,How can I change my plan?,Plan Change,KB004,Billing
+Q005,My internet is slow. What should I do?,Network,KB005,Data Usage
+Q006,How do I reset my password?,Account Access,KB006,Billing
+Q007,How can I check my remaining data?,Data Usage,KB007,Billing
+Q008,Can I activate international roaming?,Roaming,KB008,Billing
+Q009,How do I update my phone number?,Account,KB009,Account Access
+Q010,How can I request a refund?,Billing,KB010,Recharge
+Q011,How do I cancel my subscription?,Cancellation,KB011,Billing
+Q012,Why has my SIM not activated?,Activation,KB012,Plan Change
+Q013,How can I add a family member?,Account,KB013,Recharge
+Q014,Where can I download the app?,Technical,KB014,Account Access
+Q015,What should I do if payment fails?,Payment,KB015,Network
+Q016,Is there a network outage in my area?,Network,KB016,Account Access
+Q017,How do I contact customer support?,Support,KB001,Account Access
+Q018,Can I change my billing date?,Billing,KB002,Network
+Q019,What happens when I exceed my data limit?,Data Usage,KB003,Network
+Q020,Can I pause my subscription?,Plan Change,KB004,Data Usage
+Q021,How do I enable data roaming?,Roaming,KB005,Recharge
+Q022,How can I recover my account?,Account Access,KB006,Data Usage
+Q023,Why was my recharge not credited?,Recharge,KB007,Account Access
+Q024,How do I get a duplicate invoice?,Billing,KB008,Billing
+Q025,Can I transfer my plan to another number?,Plan Change,KB009,Plan Change
+Q026,How do I report a lost SIM?,Account,KB010,Billing
+Q027,How can I check usage history?,Data Usage,KB011,Data Usage
+Q028,What are the available subscription plans?,Plan Change,KB012,Recharge
+Q029,How do I change my email address?,Account,KB013,Account Access
+Q030,Why is my connection disconnected?,Network,KB014,Billing
+Q031,How do I update my payment method?,Payment,KB015,Data Usage
+Q032,Can I get support through chat?,Support,KB016,Data Usage
+Q033,How do I raise a complaint?,Support,KB001,Plan Change
+Q034,How long does a refund take?,Billing,KB002,Network
+Q035,Can I use my plan while travelling?,Roaming,KB003,Recharge
+Q036,How can I block unwanted services?,Account,KB004,Recharge
+Q037,What should I do if the app crashes?,Technical,KB005,Network
+Q038,How do I reactivate an inactive account?,Activation,KB006,Network
+Q039,Can I upgrade or downgrade my plan?,Plan Change,KB007,Billing
+Q040,How can I track an open ticket?,Support,KB008,Network

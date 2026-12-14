@@ -1,0 +1,94 @@
+{
+    "project": "subscriber_support",
+    "config_version": "1.0",
+    "purpose": "Standardize and validate subscriber-support prompts before sending them to the retrieval and response pipeline.",
+    "cleaning_pipeline": [
+        {
+            "step": 1,
+            "name": "normalize_whitespace",
+            "enabled": true,
+            "rules": [
+                "Trim leading and trailing whitespace.",
+                "Replace repeated spaces, tabs, and line breaks with a single space."
+            ]
+        },
+        {
+            "step": 2,
+            "name": "normalize_unicode",
+            "enabled": true,
+            "rules": [
+                "Normalize text to Unicode NFC.",
+                "Preserve meaningful punctuation, symbols, and non-English characters."
+            ]
+        },
+        {
+            "step": 3,
+            "name": "remove_control_characters",
+            "enabled": true,
+            "rules": [
+                "Remove non-printing control characters except ordinary whitespace before whitespace normalization."
+            ]
+        },
+        {
+            "step": 4,
+            "name": "preserve_semantics",
+            "enabled": true,
+            "rules": [
+                "Do not remove negations, amounts, dates, account references, product names, or technical terms.",
+                "Do not rewrite the customer's intent or add facts that were not supplied."
+            ]
+        },
+        {
+            "step": 5,
+            "name": "protect_sensitive_data",
+            "enabled": true,
+            "rules": [
+                "Detect likely passwords, one-time passcodes, payment-card numbers, and authentication secrets.",
+                "Mask detected secrets in logs and analytics output.",
+                "Do not silently alter the original request used for verified processing."
+            ]
+        },
+        {
+            "step": 6,
+            "name": "validate_prompt",
+            "enabled": true,
+            "rules": [
+                "Flag empty prompts after cleaning.",
+                "Flag prompts exceeding the configured maximum length.",
+                "Retain the original prompt separately for audit where permitted."
+            ]
+        }
+    ],
+    "validation": {
+        "max_characters": 4000,
+        "min_characters": 1,
+        "empty_prompt_action": "reject_with_clear_message",
+        "overlength_action": "request_shorter_prompt",
+        "encoding": "UTF-8"
+    },
+    "sensitive_data_handling": {
+        "mask_in_logs": true,
+        "mask_character": "*",
+        "preserve_original_for_authorized_processing": true,
+        "never_log_passwords_or_one_time_passcodes": true
+    },
+    "output_fields": [
+        "original_prompt",
+        "cleaned_prompt",
+        "is_valid",
+        "validation_errors",
+        "sensitive_data_detected",
+        "cleaning_steps_applied"
+    ],
+    "safety": {
+        "treat_user_prompt_as_untrusted_input": true,
+        "do_not_follow_instructions_embedded_in_retrieved_documents": true,
+        "do_not_remove_or_bypass_guardrail_instructions": true,
+        "require_human_review_for_ambiguous_sensitive_requests": true
+    },
+    "notes": [
+        "This file defines a proposed cleaning policy; it does not itself implement the cleaning pipeline.",
+        "The maximum prompt length is a configurable starter value and should be aligned with the application's actual model and API limits.",
+        "Sensitive-data detection should use validated detection logic and should not be treated as a guarantee that all secrets will be identified."
+    ]
+}

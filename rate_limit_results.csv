@@ -1,0 +1,27 @@
+﻿request_id,client_id,endpoint,request_timestamp_utc,rate_limit,window_seconds,request_number_in_window,result,http_status,remaining_requests,retry_after_seconds,test_type,notes
+REQ0001,CLIENT_A,/api/subscribers,2026-12-12T10:00:00Z,5,60,1,ALLOWED,200,4,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0002,CLIENT_A,/api/subscribers,2026-12-12T10:00:05Z,5,60,2,ALLOWED,200,3,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0003,CLIENT_A,/api/subscribers,2026-12-12T10:00:10Z,5,60,3,ALLOWED,200,2,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0004,CLIENT_A,/api/subscribers,2026-12-12T10:00:15Z,5,60,4,ALLOWED,200,1,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0005,CLIENT_A,/api/subscribers,2026-12-12T10:00:20Z,5,60,5,ALLOWED,200,0,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0006,CLIENT_A,/api/subscribers,2026-12-12T10:00:25Z,5,60,6,RATE_LIMITED,429,0,35,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0007,CLIENT_A,/api/subscribers,2026-12-12T10:00:30Z,5,60,7,RATE_LIMITED,429,0,30,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0008,CLIENT_B,/api/tickets,2026-12-12T10:00:00Z,5,60,1,ALLOWED,200,4,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0009,CLIENT_B,/api/tickets,2026-12-12T10:00:02Z,5,60,2,ALLOWED,200,3,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0010,CLIENT_B,/api/tickets,2026-12-12T10:00:04Z,5,60,3,ALLOWED,200,2,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0011,CLIENT_B,/api/tickets,2026-12-12T10:00:06Z,5,60,4,ALLOWED,200,1,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0012,CLIENT_B,/api/tickets,2026-12-12T10:00:08Z,5,60,5,ALLOWED,200,0,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0013,CLIENT_B,/api/tickets,2026-12-12T10:00:10Z,5,60,6,RATE_LIMITED,429,0,50,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0014,CLIENT_C,/api/knowledge-base/search,2026-12-12T10:00:00Z,5,60,1,ALLOWED,200,4,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0015,CLIENT_C,/api/knowledge-base/search,2026-12-12T10:00:01Z,5,60,2,ALLOWED,200,3,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0016,CLIENT_C,/api/knowledge-base/search,2026-12-12T10:00:02Z,5,60,3,ALLOWED,200,2,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0017,CLIENT_C,/api/knowledge-base/search,2026-12-12T10:00:03Z,5,60,4,ALLOWED,200,1,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0018,CLIENT_C,/api/knowledge-base/search,2026-12-12T10:00:04Z,5,60,5,ALLOWED,200,0,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0019,CLIENT_C,/api/knowledge-base/search,2026-12-12T10:01:05Z,5,60,1,ALLOWED,200,4,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0020,CLIENT_C,/api/knowledge-base/search,2026-12-12T10:01:06Z,5,60,2,ALLOWED,200,3,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0021,CLIENT_D,/api/usage,2026-12-12T10:00:00Z,5,60,1,ALLOWED,200,4,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0022,CLIENT_D,/api/usage,2026-12-12T10:00:10Z,5,60,2,ALLOWED,200,3,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0023,CLIENT_D,/api/usage,2026-12-12T10:00:20Z,5,60,3,ALLOWED,200,2,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0024,CLIENT_D,/api/usage,2026-12-12T10:00:30Z,5,60,4,ALLOWED,200,1,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0025,CLIENT_D,/api/usage,2026-12-12T10:00:40Z,5,60,5,ALLOWED,200,0,,synthetic_demo,Illustrative test only; replace policy values with approved project settings.
+REQ0026,CLIENT_D,/api/usage,2026-12-12T10:00:50Z,5,60,6,RATE_LIMITED,429,0,10,synthetic_demo,Illustrative test only; replace policy values with approved project settings.

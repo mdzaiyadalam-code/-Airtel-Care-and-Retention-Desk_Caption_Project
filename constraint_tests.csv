@@ -1,0 +1,7 @@
+test,raised,message
+primary_key,True,duplicate subscriber_id rejected
+not_null,True,null required field rejected
+unique,True,duplicate unique value rejected
+check,True,invalid value rejected by check constraint
+foreign_key,True,invalid reference rejected
+defaults,False,country=India;support_calls_30d=0

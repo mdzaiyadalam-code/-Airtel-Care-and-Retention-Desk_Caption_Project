@@ -1,0 +1,9 @@
+file_name,record_count
+agents.csv,30
+guard_tests.csv,14
+kb_articles.csv,16
+kb_questions.csv,40
+monthly_usage.csv,14400
+plans.csv,8
+raw_subscribers.csv,2450
+ticket_store.json,3582

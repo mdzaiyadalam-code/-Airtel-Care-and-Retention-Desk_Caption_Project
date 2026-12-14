@@ -1,0 +1,481 @@
+﻿experiment_id,question_id,question_text,question_category,reference_article_id,article_title,extraction_strategy,extracted_fields,chunk_index,chunk_count,extracted_context,context_characters,approx_token_count,reference_article_included,tradeoff_note,evaluation_status
+Q001_title_only_01,Q001,Why is my bill higher this month?,Billing,KB001,Understanding Your Bill,title_only,title,,,Understanding Your Bill,23,3,YES,Extract article title only.,NOT_RUN
+Q001_title_category_01,Q001,Why is my bill higher this month?,Billing,KB001,Understanding Your Bill,title_category,title+category,,,"Title: Understanding Your Bill
+Category: Billing",48,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q001_full_article_01,Q001,Why is my bill higher this month?,Billing,KB001,Understanding Your Bill,full_article,title+category+article_text,,,"Title: Understanding Your Bill
+Category: Billing
+Article: Guidance for resolving understanding your bill. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",226,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q001_chunked_article_01,Q001,Why is my bill higher this month?,Billing,KB001,Understanding Your Bill,chunked_article,title+category+article_text_chunks,1,2,"Title: Understanding Your Bill
+Category: Billing
+Chunk: Guidance for resolving understanding your bill. Verify the subscriber account, review the relevant policy, explain the a",176,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q001_chunked_article_02,Q001,Why is my bill higher this month?,Billing,KB001,Understanding Your Bill,chunked_article,title+category+article_text_chunks,2,2,"Title: Understanding Your Bill
+Category: Billing
+Chunk: olicy, explain the available options, and document the action taken.",124,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q002_title_only_01,Q002,How can I view my invoice?,Billing,KB002,How to Make a Recharge,title_only,title,,,How to Make a Recharge,22,5,YES,Extract article title only.,NOT_RUN
+Q002_title_category_01,Q002,How can I view my invoice?,Billing,KB002,How to Make a Recharge,title_category,title+category,,,"Title: How to Make a Recharge
+Category: Recharge",48,10,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q002_full_article_01,Q002,How can I view my invoice?,Billing,KB002,How to Make a Recharge,full_article,title+category+article_text,,,"Title: How to Make a Recharge
+Category: Recharge
+Article: Guidance for resolving how to make a recharge. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",225,42,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q002_chunked_article_01,Q002,How can I view my invoice?,Billing,KB002,How to Make a Recharge,chunked_article,title+category+article_text_chunks,1,2,"Title: How to Make a Recharge
+Category: Recharge
+Chunk: Guidance for resolving how to make a recharge. Verify the subscriber account, review the relevant policy, explain the av",176,34,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q002_chunked_article_02,Q002,How can I view my invoice?,Billing,KB002,How to Make a Recharge,chunked_article,title+category+article_text_chunks,2,2,"Title: How to Make a Recharge
+Category: Recharge
+Chunk: licy, explain the available options, and document the action taken.",123,25,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q003_title_only_01,Q003,How do I recharge my account?,Recharge,KB003,Changing Your Subscription Plan,title_only,title,,,Changing Your Subscription Plan,31,4,YES,Extract article title only.,NOT_RUN
+Q003_title_category_01,Q003,How do I recharge my account?,Recharge,KB003,Changing Your Subscription Plan,title_category,title+category,,,"Title: Changing Your Subscription Plan
+Category: Plan Change",60,10,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q003_full_article_01,Q003,How do I recharge my account?,Recharge,KB003,Changing Your Subscription Plan,full_article,title+category+article_text,,,"Title: Changing Your Subscription Plan
+Category: Plan Change
+Article: Guidance for resolving changing your subscription plan. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",246,41,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q003_chunked_article_01,Q003,How do I recharge my account?,Recharge,KB003,Changing Your Subscription Plan,chunked_article,title+category+article_text_chunks,1,2,"Title: Changing Your Subscription Plan
+Category: Plan Change
+Chunk: Guidance for resolving changing your subscription plan. Verify the subscriber account, review the relevant policy, expla",188,31,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q003_chunked_article_02,Q003,How do I recharge my account?,Recharge,KB003,Changing Your Subscription Plan,chunked_article,title+category+article_text_chunks,2,2,"Title: Changing Your Subscription Plan
+Category: Plan Change
+Chunk: levant policy, explain the available options, and document the action taken.",144,26,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q004_title_only_01,Q004,How can I change my plan?,Plan Change,KB004,Troubleshooting Slow Internet,title_only,title,,,Troubleshooting Slow Internet,29,3,YES,Extract article title only.,NOT_RUN
+Q004_title_category_01,Q004,How can I change my plan?,Plan Change,KB004,Troubleshooting Slow Internet,title_category,title+category,,,"Title: Troubleshooting Slow Internet
+Category: Network",54,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q004_full_article_01,Q004,How can I change my plan?,Plan Change,KB004,Troubleshooting Slow Internet,full_article,title+category+article_text,,,"Title: Troubleshooting Slow Internet
+Category: Network
+Article: Guidance for resolving troubleshooting slow internet. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",238,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q004_chunked_article_01,Q004,How can I change my plan?,Plan Change,KB004,Troubleshooting Slow Internet,chunked_article,title+category+article_text_chunks,1,2,"Title: Troubleshooting Slow Internet
+Category: Network
+Chunk: Guidance for resolving troubleshooting slow internet. Verify the subscriber account, review the relevant policy, explain",182,28,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q004_chunked_article_02,Q004,How can I change my plan?,Plan Change,KB004,Troubleshooting Slow Internet,chunked_article,title+category+article_text_chunks,2,2,"Title: Troubleshooting Slow Internet
+Category: Network
+Chunk: vant policy, explain the available options, and document the action taken.",136,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q005_title_only_01,Q005,My internet is slow. What should I do?,Network,KB005,Resetting Account Password,title_only,title,,,Resetting Account Password,26,3,YES,Extract article title only.,NOT_RUN
+Q005_title_category_01,Q005,My internet is slow. What should I do?,Network,KB005,Resetting Account Password,title_category,title+category,,,"Title: Resetting Account Password
+Category: Account Access",58,9,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q005_full_article_01,Q005,My internet is slow. What should I do?,Network,KB005,Resetting Account Password,full_article,title+category+article_text,,,"Title: Resetting Account Password
+Category: Account Access
+Article: Guidance for resolving resetting account password. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",239,39,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q005_chunked_article_01,Q005,My internet is slow. What should I do?,Network,KB005,Resetting Account Password,chunked_article,title+category+article_text_chunks,1,2,"Title: Resetting Account Password
+Category: Account Access
+Chunk: Guidance for resolving resetting account password. Verify the subscriber account, review the relevant policy, explain th",186,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q005_chunked_article_02,Q005,My internet is slow. What should I do?,Network,KB005,Resetting Account Password,chunked_article,title+category+article_text_chunks,2,2,"Title: Resetting Account Password
+Category: Account Access
+Chunk: t policy, explain the available options, and document the action taken.",137,25,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q006_title_only_01,Q006,How do I reset my password?,Account Access,KB006,Checking Data Balance,title_only,title,,,Checking Data Balance,21,3,YES,Extract article title only.,NOT_RUN
+Q006_title_category_01,Q006,How do I reset my password?,Account Access,KB006,Checking Data Balance,title_category,title+category,,,"Title: Checking Data Balance
+Category: Data Usage",49,9,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q006_full_article_01,Q006,How do I reset my password?,Account Access,KB006,Checking Data Balance,full_article,title+category+article_text,,,"Title: Checking Data Balance
+Category: Data Usage
+Article: Guidance for resolving checking data balance. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",225,39,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q006_chunked_article_01,Q006,How do I reset my password?,Account Access,KB006,Checking Data Balance,chunked_article,title+category+article_text_chunks,1,2,"Title: Checking Data Balance
+Category: Data Usage
+Chunk: Guidance for resolving checking data balance. Verify the subscriber account, review the relevant policy, explain the ava",177,31,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q006_chunked_article_02,Q006,How do I reset my password?,Account Access,KB006,Checking Data Balance,chunked_article,title+category+article_text_chunks,2,2,"Title: Checking Data Balance
+Category: Data Usage
+Chunk: icy, explain the available options, and document the action taken.",123,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q007_title_only_01,Q007,How can I check my remaining data?,Data Usage,KB007,International Roaming Basics,title_only,title,,,International Roaming Basics,28,3,YES,Extract article title only.,NOT_RUN
+Q007_title_category_01,Q007,How can I check my remaining data?,Data Usage,KB007,International Roaming Basics,title_category,title+category,,,"Title: International Roaming Basics
+Category: Roaming",53,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q007_full_article_01,Q007,How can I check my remaining data?,Data Usage,KB007,International Roaming Basics,full_article,title+category+article_text,,,"Title: International Roaming Basics
+Category: Roaming
+Article: Guidance for resolving international roaming basics. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",236,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q007_chunked_article_01,Q007,How can I check my remaining data?,Data Usage,KB007,International Roaming Basics,chunked_article,title+category+article_text_chunks,1,2,"Title: International Roaming Basics
+Category: Roaming
+Chunk: Guidance for resolving international roaming basics. Verify the subscriber account, review the relevant policy, explain ",181,28,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q007_chunked_article_02,Q007,How can I check my remaining data?,Data Usage,KB007,International Roaming Basics,chunked_article,title+category+article_text_chunks,2,2,"Title: International Roaming Basics
+Category: Roaming
+Chunk: ant policy, explain the available options, and document the action taken.",134,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q008_title_only_01,Q008,Can I activate international roaming?,Roaming,KB008,Updating Contact Details,title_only,title,,,Updating Contact Details,24,3,YES,Extract article title only.,NOT_RUN
+Q008_title_category_01,Q008,Can I activate international roaming?,Roaming,KB008,Updating Contact Details,title_category,title+category,,,"Title: Updating Contact Details
+Category: Account",49,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q008_full_article_01,Q008,Can I activate international roaming?,Roaming,KB008,Updating Contact Details,full_article,title+category+article_text,,,"Title: Updating Contact Details
+Category: Account
+Article: Guidance for resolving updating contact details. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",228,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q008_chunked_article_01,Q008,Can I activate international roaming?,Roaming,KB008,Updating Contact Details,chunked_article,title+category+article_text_chunks,1,2,"Title: Updating Contact Details
+Category: Account
+Chunk: Guidance for resolving updating contact details. Verify the subscriber account, review the relevant policy, explain the ",177,29,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q008_chunked_article_02,Q008,Can I activate international roaming?,Roaming,KB008,Updating Contact Details,chunked_article,title+category+article_text_chunks,2,2,"Title: Updating Contact Details
+Category: Account
+Chunk: policy, explain the available options, and document the action taken.",126,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q009_title_only_01,Q009,How do I update my phone number?,Account,KB009,Requesting a Refund,title_only,title,,,Requesting a Refund,19,3,YES,Extract article title only.,NOT_RUN
+Q009_title_category_01,Q009,How do I update my phone number?,Account,KB009,Requesting a Refund,title_category,title+category,,,"Title: Requesting a Refund
+Category: Billing",44,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q009_full_article_01,Q009,How do I update my phone number?,Account,KB009,Requesting a Refund,full_article,title+category+article_text,,,"Title: Requesting a Refund
+Category: Billing
+Article: Guidance for resolving requesting a refund. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",218,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q009_chunked_article_01,Q009,How do I update my phone number?,Account,KB009,Requesting a Refund,chunked_article,title+category+article_text_chunks,1,2,"Title: Requesting a Refund
+Category: Billing
+Chunk: Guidance for resolving requesting a refund. Verify the subscriber account, review the relevant policy, explain the avail",172,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q009_chunked_article_02,Q009,How do I update my phone number?,Account,KB009,Requesting a Refund,chunked_article,title+category+article_text_chunks,2,2,"Title: Requesting a Refund
+Category: Billing
+Chunk: y, explain the available options, and document the action taken.",116,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q010_title_only_01,Q010,How can I request a refund?,Billing,KB010,Cancelling a Subscription,title_only,title,,,Cancelling a Subscription,25,3,YES,Extract article title only.,NOT_RUN
+Q010_title_category_01,Q010,How can I request a refund?,Billing,KB010,Cancelling a Subscription,title_category,title+category,,,"Title: Cancelling a Subscription
+Category: Cancellation",55,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q010_full_article_01,Q010,How can I request a refund?,Billing,KB010,Cancelling a Subscription,full_article,title+category+article_text,,,"Title: Cancelling a Subscription
+Category: Cancellation
+Article: Guidance for resolving cancelling a subscription. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",235,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q010_chunked_article_01,Q010,How can I request a refund?,Billing,KB010,Cancelling a Subscription,chunked_article,title+category+article_text_chunks,1,2,"Title: Cancelling a Subscription
+Category: Cancellation
+Chunk: Guidance for resolving cancelling a subscription. Verify the subscriber account, review the relevant policy, explain the",183,29,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q010_chunked_article_02,Q010,How can I request a refund?,Billing,KB010,Cancelling a Subscription,chunked_article,title+category+article_text_chunks,2,2,"Title: Cancelling a Subscription
+Category: Cancellation
+Chunk:  policy, explain the available options, and document the action taken.",133,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q011_title_only_01,Q011,How do I cancel my subscription?,Cancellation,KB011,SIM Activation Steps,title_only,title,,,SIM Activation Steps,20,3,YES,Extract article title only.,NOT_RUN
+Q011_title_category_01,Q011,How do I cancel my subscription?,Cancellation,KB011,SIM Activation Steps,title_category,title+category,,,"Title: SIM Activation Steps
+Category: Activation",48,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q011_full_article_01,Q011,How do I cancel my subscription?,Cancellation,KB011,SIM Activation Steps,full_article,title+category+article_text,,,"Title: SIM Activation Steps
+Category: Activation
+Article: Guidance for resolving sim activation steps. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",223,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q011_chunked_article_01,Q011,How do I cancel my subscription?,Cancellation,KB011,SIM Activation Steps,chunked_article,title+category+article_text_chunks,1,2,"Title: SIM Activation Steps
+Category: Activation
+Chunk: Guidance for resolving sim activation steps. Verify the subscriber account, review the relevant policy, explain the avai",176,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q011_chunked_article_02,Q011,How do I cancel my subscription?,Cancellation,KB011,SIM Activation Steps,chunked_article,title+category+article_text_chunks,2,2,"Title: SIM Activation Steps
+Category: Activation
+Chunk: cy, explain the available options, and document the action taken.",121,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q012_title_only_01,Q012,Why has my SIM not activated?,Activation,KB012,Managing Family Members,title_only,title,,,Managing Family Members,23,3,YES,Extract article title only.,NOT_RUN
+Q012_title_category_01,Q012,Why has my SIM not activated?,Activation,KB012,Managing Family Members,title_category,title+category,,,"Title: Managing Family Members
+Category: Account",48,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q012_full_article_01,Q012,Why has my SIM not activated?,Activation,KB012,Managing Family Members,full_article,title+category+article_text,,,"Title: Managing Family Members
+Category: Account
+Article: Guidance for resolving managing family members. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",226,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q012_chunked_article_01,Q012,Why has my SIM not activated?,Activation,KB012,Managing Family Members,chunked_article,title+category+article_text_chunks,1,2,"Title: Managing Family Members
+Category: Account
+Chunk: Guidance for resolving managing family members. Verify the subscriber account, review the relevant policy, explain the a",176,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q012_chunked_article_02,Q012,Why has my SIM not activated?,Activation,KB012,Managing Family Members,chunked_article,title+category+article_text_chunks,2,2,"Title: Managing Family Members
+Category: Account
+Chunk: olicy, explain the available options, and document the action taken.",124,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q013_title_only_01,Q013,How can I add a family member?,Account,KB013,Using the Mobile App,title_only,title,,,Using the Mobile App,20,4,YES,Extract article title only.,NOT_RUN
+Q013_title_category_01,Q013,How can I add a family member?,Account,KB013,Using the Mobile App,title_category,title+category,,,"Title: Using the Mobile App
+Category: Technical",47,9,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q013_full_article_01,Q013,How can I add a family member?,Account,KB013,Using the Mobile App,full_article,title+category+article_text,,,"Title: Using the Mobile App
+Category: Technical
+Article: Guidance for resolving using the mobile app. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",222,40,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q013_chunked_article_01,Q013,How can I add a family member?,Account,KB013,Using the Mobile App,chunked_article,title+category+article_text_chunks,1,2,"Title: Using the Mobile App
+Category: Technical
+Chunk: Guidance for resolving using the mobile app. Verify the subscriber account, review the relevant policy, explain the avai",175,32,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q013_chunked_article_02,Q013,How can I add a family member?,Account,KB013,Using the Mobile App,chunked_article,title+category+article_text_chunks,2,2,"Title: Using the Mobile App
+Category: Technical
+Chunk: cy, explain the available options, and document the action taken.",120,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q014_title_only_01,Q014,Where can I download the app?,Technical,KB014,Payment Failure Troubleshooting,title_only,title,,,Payment Failure Troubleshooting,31,3,YES,Extract article title only.,NOT_RUN
+Q014_title_category_01,Q014,Where can I download the app?,Technical,KB014,Payment Failure Troubleshooting,title_category,title+category,,,"Title: Payment Failure Troubleshooting
+Category: Payment",56,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q014_full_article_01,Q014,Where can I download the app?,Technical,KB014,Payment Failure Troubleshooting,full_article,title+category+article_text,,,"Title: Payment Failure Troubleshooting
+Category: Payment
+Article: Guidance for resolving payment failure troubleshooting. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",242,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q014_chunked_article_01,Q014,Where can I download the app?,Technical,KB014,Payment Failure Troubleshooting,chunked_article,title+category+article_text_chunks,1,2,"Title: Payment Failure Troubleshooting
+Category: Payment
+Chunk: Guidance for resolving payment failure troubleshooting. Verify the subscriber account, review the relevant policy, expla",184,28,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q014_chunked_article_02,Q014,Where can I download the app?,Technical,KB014,Payment Failure Troubleshooting,chunked_article,title+category+article_text_chunks,2,2,"Title: Payment Failure Troubleshooting
+Category: Payment
+Chunk: levant policy, explain the available options, and document the action taken.",140,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q015_title_only_01,Q015,What should I do if payment fails?,Payment,KB015,Network Outage Information,title_only,title,,,Network Outage Information,26,3,YES,Extract article title only.,NOT_RUN
+Q015_title_category_01,Q015,What should I do if payment fails?,Payment,KB015,Network Outage Information,title_category,title+category,,,"Title: Network Outage Information
+Category: Network",51,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q015_full_article_01,Q015,What should I do if payment fails?,Payment,KB015,Network Outage Information,full_article,title+category+article_text,,,"Title: Network Outage Information
+Category: Network
+Article: Guidance for resolving network outage information. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",232,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q015_chunked_article_01,Q015,What should I do if payment fails?,Payment,KB015,Network Outage Information,chunked_article,title+category+article_text_chunks,1,2,"Title: Network Outage Information
+Category: Network
+Chunk: Guidance for resolving network outage information. Verify the subscriber account, review the relevant policy, explain th",179,29,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q015_chunked_article_02,Q015,What should I do if payment fails?,Payment,KB015,Network Outage Information,chunked_article,title+category+article_text_chunks,2,2,"Title: Network Outage Information
+Category: Network
+Chunk: t policy, explain the available options, and document the action taken.",130,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q016_title_only_01,Q016,Is there a network outage in my area?,Network,KB016,Escalating a Support Request,title_only,title,,,Escalating a Support Request,28,4,YES,Extract article title only.,NOT_RUN
+Q016_title_category_01,Q016,Is there a network outage in my area?,Network,KB016,Escalating a Support Request,title_category,title+category,,,"Title: Escalating a Support Request
+Category: Support",53,9,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q016_full_article_01,Q016,Is there a network outage in my area?,Network,KB016,Escalating a Support Request,full_article,title+category+article_text,,,"Title: Escalating a Support Request
+Category: Support
+Article: Guidance for resolving escalating a support request. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",236,40,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q016_chunked_article_01,Q016,Is there a network outage in my area?,Network,KB016,Escalating a Support Request,chunked_article,title+category+article_text_chunks,1,2,"Title: Escalating a Support Request
+Category: Support
+Chunk: Guidance for resolving escalating a support request. Verify the subscriber account, review the relevant policy, explain ",181,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q016_chunked_article_02,Q016,Is there a network outage in my area?,Network,KB016,Escalating a Support Request,chunked_article,title+category+article_text_chunks,2,2,"Title: Escalating a Support Request
+Category: Support
+Chunk: ant policy, explain the available options, and document the action taken.",134,25,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q017_title_only_01,Q017,How do I contact customer support?,Support,KB001,Understanding Your Bill,title_only,title,,,Understanding Your Bill,23,3,YES,Extract article title only.,NOT_RUN
+Q017_title_category_01,Q017,How do I contact customer support?,Support,KB001,Understanding Your Bill,title_category,title+category,,,"Title: Understanding Your Bill
+Category: Billing",48,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q017_full_article_01,Q017,How do I contact customer support?,Support,KB001,Understanding Your Bill,full_article,title+category+article_text,,,"Title: Understanding Your Bill
+Category: Billing
+Article: Guidance for resolving understanding your bill. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",226,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q017_chunked_article_01,Q017,How do I contact customer support?,Support,KB001,Understanding Your Bill,chunked_article,title+category+article_text_chunks,1,2,"Title: Understanding Your Bill
+Category: Billing
+Chunk: Guidance for resolving understanding your bill. Verify the subscriber account, review the relevant policy, explain the a",176,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q017_chunked_article_02,Q017,How do I contact customer support?,Support,KB001,Understanding Your Bill,chunked_article,title+category+article_text_chunks,2,2,"Title: Understanding Your Bill
+Category: Billing
+Chunk: olicy, explain the available options, and document the action taken.",124,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q018_title_only_01,Q018,Can I change my billing date?,Billing,KB002,How to Make a Recharge,title_only,title,,,How to Make a Recharge,22,5,YES,Extract article title only.,NOT_RUN
+Q018_title_category_01,Q018,Can I change my billing date?,Billing,KB002,How to Make a Recharge,title_category,title+category,,,"Title: How to Make a Recharge
+Category: Recharge",48,10,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q018_full_article_01,Q018,Can I change my billing date?,Billing,KB002,How to Make a Recharge,full_article,title+category+article_text,,,"Title: How to Make a Recharge
+Category: Recharge
+Article: Guidance for resolving how to make a recharge. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",225,42,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q018_chunked_article_01,Q018,Can I change my billing date?,Billing,KB002,How to Make a Recharge,chunked_article,title+category+article_text_chunks,1,2,"Title: How to Make a Recharge
+Category: Recharge
+Chunk: Guidance for resolving how to make a recharge. Verify the subscriber account, review the relevant policy, explain the av",176,34,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q018_chunked_article_02,Q018,Can I change my billing date?,Billing,KB002,How to Make a Recharge,chunked_article,title+category+article_text_chunks,2,2,"Title: How to Make a Recharge
+Category: Recharge
+Chunk: licy, explain the available options, and document the action taken.",123,25,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q019_title_only_01,Q019,What happens when I exceed my data limit?,Data Usage,KB003,Changing Your Subscription Plan,title_only,title,,,Changing Your Subscription Plan,31,4,YES,Extract article title only.,NOT_RUN
+Q019_title_category_01,Q019,What happens when I exceed my data limit?,Data Usage,KB003,Changing Your Subscription Plan,title_category,title+category,,,"Title: Changing Your Subscription Plan
+Category: Plan Change",60,10,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q019_full_article_01,Q019,What happens when I exceed my data limit?,Data Usage,KB003,Changing Your Subscription Plan,full_article,title+category+article_text,,,"Title: Changing Your Subscription Plan
+Category: Plan Change
+Article: Guidance for resolving changing your subscription plan. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",246,41,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q019_chunked_article_01,Q019,What happens when I exceed my data limit?,Data Usage,KB003,Changing Your Subscription Plan,chunked_article,title+category+article_text_chunks,1,2,"Title: Changing Your Subscription Plan
+Category: Plan Change
+Chunk: Guidance for resolving changing your subscription plan. Verify the subscriber account, review the relevant policy, expla",188,31,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q019_chunked_article_02,Q019,What happens when I exceed my data limit?,Data Usage,KB003,Changing Your Subscription Plan,chunked_article,title+category+article_text_chunks,2,2,"Title: Changing Your Subscription Plan
+Category: Plan Change
+Chunk: levant policy, explain the available options, and document the action taken.",144,26,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q020_title_only_01,Q020,Can I pause my subscription?,Plan Change,KB004,Troubleshooting Slow Internet,title_only,title,,,Troubleshooting Slow Internet,29,3,YES,Extract article title only.,NOT_RUN
+Q020_title_category_01,Q020,Can I pause my subscription?,Plan Change,KB004,Troubleshooting Slow Internet,title_category,title+category,,,"Title: Troubleshooting Slow Internet
+Category: Network",54,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q020_full_article_01,Q020,Can I pause my subscription?,Plan Change,KB004,Troubleshooting Slow Internet,full_article,title+category+article_text,,,"Title: Troubleshooting Slow Internet
+Category: Network
+Article: Guidance for resolving troubleshooting slow internet. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",238,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q020_chunked_article_01,Q020,Can I pause my subscription?,Plan Change,KB004,Troubleshooting Slow Internet,chunked_article,title+category+article_text_chunks,1,2,"Title: Troubleshooting Slow Internet
+Category: Network
+Chunk: Guidance for resolving troubleshooting slow internet. Verify the subscriber account, review the relevant policy, explain",182,28,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q020_chunked_article_02,Q020,Can I pause my subscription?,Plan Change,KB004,Troubleshooting Slow Internet,chunked_article,title+category+article_text_chunks,2,2,"Title: Troubleshooting Slow Internet
+Category: Network
+Chunk: vant policy, explain the available options, and document the action taken.",136,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q021_title_only_01,Q021,How do I enable data roaming?,Roaming,KB005,Resetting Account Password,title_only,title,,,Resetting Account Password,26,3,YES,Extract article title only.,NOT_RUN
+Q021_title_category_01,Q021,How do I enable data roaming?,Roaming,KB005,Resetting Account Password,title_category,title+category,,,"Title: Resetting Account Password
+Category: Account Access",58,9,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q021_full_article_01,Q021,How do I enable data roaming?,Roaming,KB005,Resetting Account Password,full_article,title+category+article_text,,,"Title: Resetting Account Password
+Category: Account Access
+Article: Guidance for resolving resetting account password. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",239,39,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q021_chunked_article_01,Q021,How do I enable data roaming?,Roaming,KB005,Resetting Account Password,chunked_article,title+category+article_text_chunks,1,2,"Title: Resetting Account Password
+Category: Account Access
+Chunk: Guidance for resolving resetting account password. Verify the subscriber account, review the relevant policy, explain th",186,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q021_chunked_article_02,Q021,How do I enable data roaming?,Roaming,KB005,Resetting Account Password,chunked_article,title+category+article_text_chunks,2,2,"Title: Resetting Account Password
+Category: Account Access
+Chunk: t policy, explain the available options, and document the action taken.",137,25,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q022_title_only_01,Q022,How can I recover my account?,Account Access,KB006,Checking Data Balance,title_only,title,,,Checking Data Balance,21,3,YES,Extract article title only.,NOT_RUN
+Q022_title_category_01,Q022,How can I recover my account?,Account Access,KB006,Checking Data Balance,title_category,title+category,,,"Title: Checking Data Balance
+Category: Data Usage",49,9,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q022_full_article_01,Q022,How can I recover my account?,Account Access,KB006,Checking Data Balance,full_article,title+category+article_text,,,"Title: Checking Data Balance
+Category: Data Usage
+Article: Guidance for resolving checking data balance. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",225,39,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q022_chunked_article_01,Q022,How can I recover my account?,Account Access,KB006,Checking Data Balance,chunked_article,title+category+article_text_chunks,1,2,"Title: Checking Data Balance
+Category: Data Usage
+Chunk: Guidance for resolving checking data balance. Verify the subscriber account, review the relevant policy, explain the ava",177,31,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q022_chunked_article_02,Q022,How can I recover my account?,Account Access,KB006,Checking Data Balance,chunked_article,title+category+article_text_chunks,2,2,"Title: Checking Data Balance
+Category: Data Usage
+Chunk: icy, explain the available options, and document the action taken.",123,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q023_title_only_01,Q023,Why was my recharge not credited?,Recharge,KB007,International Roaming Basics,title_only,title,,,International Roaming Basics,28,3,YES,Extract article title only.,NOT_RUN
+Q023_title_category_01,Q023,Why was my recharge not credited?,Recharge,KB007,International Roaming Basics,title_category,title+category,,,"Title: International Roaming Basics
+Category: Roaming",53,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q023_full_article_01,Q023,Why was my recharge not credited?,Recharge,KB007,International Roaming Basics,full_article,title+category+article_text,,,"Title: International Roaming Basics
+Category: Roaming
+Article: Guidance for resolving international roaming basics. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",236,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q023_chunked_article_01,Q023,Why was my recharge not credited?,Recharge,KB007,International Roaming Basics,chunked_article,title+category+article_text_chunks,1,2,"Title: International Roaming Basics
+Category: Roaming
+Chunk: Guidance for resolving international roaming basics. Verify the subscriber account, review the relevant policy, explain ",181,28,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q023_chunked_article_02,Q023,Why was my recharge not credited?,Recharge,KB007,International Roaming Basics,chunked_article,title+category+article_text_chunks,2,2,"Title: International Roaming Basics
+Category: Roaming
+Chunk: ant policy, explain the available options, and document the action taken.",134,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q024_title_only_01,Q024,How do I get a duplicate invoice?,Billing,KB008,Updating Contact Details,title_only,title,,,Updating Contact Details,24,3,YES,Extract article title only.,NOT_RUN
+Q024_title_category_01,Q024,How do I get a duplicate invoice?,Billing,KB008,Updating Contact Details,title_category,title+category,,,"Title: Updating Contact Details
+Category: Account",49,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q024_full_article_01,Q024,How do I get a duplicate invoice?,Billing,KB008,Updating Contact Details,full_article,title+category+article_text,,,"Title: Updating Contact Details
+Category: Account
+Article: Guidance for resolving updating contact details. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",228,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q024_chunked_article_01,Q024,How do I get a duplicate invoice?,Billing,KB008,Updating Contact Details,chunked_article,title+category+article_text_chunks,1,2,"Title: Updating Contact Details
+Category: Account
+Chunk: Guidance for resolving updating contact details. Verify the subscriber account, review the relevant policy, explain the ",177,29,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q024_chunked_article_02,Q024,How do I get a duplicate invoice?,Billing,KB008,Updating Contact Details,chunked_article,title+category+article_text_chunks,2,2,"Title: Updating Contact Details
+Category: Account
+Chunk: policy, explain the available options, and document the action taken.",126,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q025_title_only_01,Q025,Can I transfer my plan to another number?,Plan Change,KB009,Requesting a Refund,title_only,title,,,Requesting a Refund,19,3,YES,Extract article title only.,NOT_RUN
+Q025_title_category_01,Q025,Can I transfer my plan to another number?,Plan Change,KB009,Requesting a Refund,title_category,title+category,,,"Title: Requesting a Refund
+Category: Billing",44,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q025_full_article_01,Q025,Can I transfer my plan to another number?,Plan Change,KB009,Requesting a Refund,full_article,title+category+article_text,,,"Title: Requesting a Refund
+Category: Billing
+Article: Guidance for resolving requesting a refund. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",218,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q025_chunked_article_01,Q025,Can I transfer my plan to another number?,Plan Change,KB009,Requesting a Refund,chunked_article,title+category+article_text_chunks,1,2,"Title: Requesting a Refund
+Category: Billing
+Chunk: Guidance for resolving requesting a refund. Verify the subscriber account, review the relevant policy, explain the avail",172,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q025_chunked_article_02,Q025,Can I transfer my plan to another number?,Plan Change,KB009,Requesting a Refund,chunked_article,title+category+article_text_chunks,2,2,"Title: Requesting a Refund
+Category: Billing
+Chunk: y, explain the available options, and document the action taken.",116,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q026_title_only_01,Q026,How do I report a lost SIM?,Account,KB010,Cancelling a Subscription,title_only,title,,,Cancelling a Subscription,25,3,YES,Extract article title only.,NOT_RUN
+Q026_title_category_01,Q026,How do I report a lost SIM?,Account,KB010,Cancelling a Subscription,title_category,title+category,,,"Title: Cancelling a Subscription
+Category: Cancellation",55,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q026_full_article_01,Q026,How do I report a lost SIM?,Account,KB010,Cancelling a Subscription,full_article,title+category+article_text,,,"Title: Cancelling a Subscription
+Category: Cancellation
+Article: Guidance for resolving cancelling a subscription. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",235,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q026_chunked_article_01,Q026,How do I report a lost SIM?,Account,KB010,Cancelling a Subscription,chunked_article,title+category+article_text_chunks,1,2,"Title: Cancelling a Subscription
+Category: Cancellation
+Chunk: Guidance for resolving cancelling a subscription. Verify the subscriber account, review the relevant policy, explain the",183,29,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q026_chunked_article_02,Q026,How do I report a lost SIM?,Account,KB010,Cancelling a Subscription,chunked_article,title+category+article_text_chunks,2,2,"Title: Cancelling a Subscription
+Category: Cancellation
+Chunk:  policy, explain the available options, and document the action taken.",133,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q027_title_only_01,Q027,How can I check usage history?,Data Usage,KB011,SIM Activation Steps,title_only,title,,,SIM Activation Steps,20,3,YES,Extract article title only.,NOT_RUN
+Q027_title_category_01,Q027,How can I check usage history?,Data Usage,KB011,SIM Activation Steps,title_category,title+category,,,"Title: SIM Activation Steps
+Category: Activation",48,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q027_full_article_01,Q027,How can I check usage history?,Data Usage,KB011,SIM Activation Steps,full_article,title+category+article_text,,,"Title: SIM Activation Steps
+Category: Activation
+Article: Guidance for resolving sim activation steps. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",223,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q027_chunked_article_01,Q027,How can I check usage history?,Data Usage,KB011,SIM Activation Steps,chunked_article,title+category+article_text_chunks,1,2,"Title: SIM Activation Steps
+Category: Activation
+Chunk: Guidance for resolving sim activation steps. Verify the subscriber account, review the relevant policy, explain the avai",176,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q027_chunked_article_02,Q027,How can I check usage history?,Data Usage,KB011,SIM Activation Steps,chunked_article,title+category+article_text_chunks,2,2,"Title: SIM Activation Steps
+Category: Activation
+Chunk: cy, explain the available options, and document the action taken.",121,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q028_title_only_01,Q028,What are the available subscription plans?,Plan Change,KB012,Managing Family Members,title_only,title,,,Managing Family Members,23,3,YES,Extract article title only.,NOT_RUN
+Q028_title_category_01,Q028,What are the available subscription plans?,Plan Change,KB012,Managing Family Members,title_category,title+category,,,"Title: Managing Family Members
+Category: Account",48,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q028_full_article_01,Q028,What are the available subscription plans?,Plan Change,KB012,Managing Family Members,full_article,title+category+article_text,,,"Title: Managing Family Members
+Category: Account
+Article: Guidance for resolving managing family members. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",226,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q028_chunked_article_01,Q028,What are the available subscription plans?,Plan Change,KB012,Managing Family Members,chunked_article,title+category+article_text_chunks,1,2,"Title: Managing Family Members
+Category: Account
+Chunk: Guidance for resolving managing family members. Verify the subscriber account, review the relevant policy, explain the a",176,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q028_chunked_article_02,Q028,What are the available subscription plans?,Plan Change,KB012,Managing Family Members,chunked_article,title+category+article_text_chunks,2,2,"Title: Managing Family Members
+Category: Account
+Chunk: olicy, explain the available options, and document the action taken.",124,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q029_title_only_01,Q029,How do I change my email address?,Account,KB013,Using the Mobile App,title_only,title,,,Using the Mobile App,20,4,YES,Extract article title only.,NOT_RUN
+Q029_title_category_01,Q029,How do I change my email address?,Account,KB013,Using the Mobile App,title_category,title+category,,,"Title: Using the Mobile App
+Category: Technical",47,9,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q029_full_article_01,Q029,How do I change my email address?,Account,KB013,Using the Mobile App,full_article,title+category+article_text,,,"Title: Using the Mobile App
+Category: Technical
+Article: Guidance for resolving using the mobile app. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",222,40,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q029_chunked_article_01,Q029,How do I change my email address?,Account,KB013,Using the Mobile App,chunked_article,title+category+article_text_chunks,1,2,"Title: Using the Mobile App
+Category: Technical
+Chunk: Guidance for resolving using the mobile app. Verify the subscriber account, review the relevant policy, explain the avai",175,32,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q029_chunked_article_02,Q029,How do I change my email address?,Account,KB013,Using the Mobile App,chunked_article,title+category+article_text_chunks,2,2,"Title: Using the Mobile App
+Category: Technical
+Chunk: cy, explain the available options, and document the action taken.",120,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q030_title_only_01,Q030,Why is my connection disconnected?,Network,KB014,Payment Failure Troubleshooting,title_only,title,,,Payment Failure Troubleshooting,31,3,YES,Extract article title only.,NOT_RUN
+Q030_title_category_01,Q030,Why is my connection disconnected?,Network,KB014,Payment Failure Troubleshooting,title_category,title+category,,,"Title: Payment Failure Troubleshooting
+Category: Payment",56,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q030_full_article_01,Q030,Why is my connection disconnected?,Network,KB014,Payment Failure Troubleshooting,full_article,title+category+article_text,,,"Title: Payment Failure Troubleshooting
+Category: Payment
+Article: Guidance for resolving payment failure troubleshooting. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",242,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q030_chunked_article_01,Q030,Why is my connection disconnected?,Network,KB014,Payment Failure Troubleshooting,chunked_article,title+category+article_text_chunks,1,2,"Title: Payment Failure Troubleshooting
+Category: Payment
+Chunk: Guidance for resolving payment failure troubleshooting. Verify the subscriber account, review the relevant policy, expla",184,28,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q030_chunked_article_02,Q030,Why is my connection disconnected?,Network,KB014,Payment Failure Troubleshooting,chunked_article,title+category+article_text_chunks,2,2,"Title: Payment Failure Troubleshooting
+Category: Payment
+Chunk: levant policy, explain the available options, and document the action taken.",140,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q031_title_only_01,Q031,How do I update my payment method?,Payment,KB015,Network Outage Information,title_only,title,,,Network Outage Information,26,3,YES,Extract article title only.,NOT_RUN
+Q031_title_category_01,Q031,How do I update my payment method?,Payment,KB015,Network Outage Information,title_category,title+category,,,"Title: Network Outage Information
+Category: Network",51,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q031_full_article_01,Q031,How do I update my payment method?,Payment,KB015,Network Outage Information,full_article,title+category+article_text,,,"Title: Network Outage Information
+Category: Network
+Article: Guidance for resolving network outage information. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",232,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q031_chunked_article_01,Q031,How do I update my payment method?,Payment,KB015,Network Outage Information,chunked_article,title+category+article_text_chunks,1,2,"Title: Network Outage Information
+Category: Network
+Chunk: Guidance for resolving network outage information. Verify the subscriber account, review the relevant policy, explain th",179,29,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q031_chunked_article_02,Q031,How do I update my payment method?,Payment,KB015,Network Outage Information,chunked_article,title+category+article_text_chunks,2,2,"Title: Network Outage Information
+Category: Network
+Chunk: t policy, explain the available options, and document the action taken.",130,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q032_title_only_01,Q032,Can I get support through chat?,Support,KB016,Escalating a Support Request,title_only,title,,,Escalating a Support Request,28,4,YES,Extract article title only.,NOT_RUN
+Q032_title_category_01,Q032,Can I get support through chat?,Support,KB016,Escalating a Support Request,title_category,title+category,,,"Title: Escalating a Support Request
+Category: Support",53,9,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q032_full_article_01,Q032,Can I get support through chat?,Support,KB016,Escalating a Support Request,full_article,title+category+article_text,,,"Title: Escalating a Support Request
+Category: Support
+Article: Guidance for resolving escalating a support request. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",236,40,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q032_chunked_article_01,Q032,Can I get support through chat?,Support,KB016,Escalating a Support Request,chunked_article,title+category+article_text_chunks,1,2,"Title: Escalating a Support Request
+Category: Support
+Chunk: Guidance for resolving escalating a support request. Verify the subscriber account, review the relevant policy, explain ",181,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q032_chunked_article_02,Q032,Can I get support through chat?,Support,KB016,Escalating a Support Request,chunked_article,title+category+article_text_chunks,2,2,"Title: Escalating a Support Request
+Category: Support
+Chunk: ant policy, explain the available options, and document the action taken.",134,25,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q033_title_only_01,Q033,How do I raise a complaint?,Support,KB001,Understanding Your Bill,title_only,title,,,Understanding Your Bill,23,3,YES,Extract article title only.,NOT_RUN
+Q033_title_category_01,Q033,How do I raise a complaint?,Support,KB001,Understanding Your Bill,title_category,title+category,,,"Title: Understanding Your Bill
+Category: Billing",48,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q033_full_article_01,Q033,How do I raise a complaint?,Support,KB001,Understanding Your Bill,full_article,title+category+article_text,,,"Title: Understanding Your Bill
+Category: Billing
+Article: Guidance for resolving understanding your bill. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",226,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q033_chunked_article_01,Q033,How do I raise a complaint?,Support,KB001,Understanding Your Bill,chunked_article,title+category+article_text_chunks,1,2,"Title: Understanding Your Bill
+Category: Billing
+Chunk: Guidance for resolving understanding your bill. Verify the subscriber account, review the relevant policy, explain the a",176,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q033_chunked_article_02,Q033,How do I raise a complaint?,Support,KB001,Understanding Your Bill,chunked_article,title+category+article_text_chunks,2,2,"Title: Understanding Your Bill
+Category: Billing
+Chunk: olicy, explain the available options, and document the action taken.",124,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q034_title_only_01,Q034,How long does a refund take?,Billing,KB002,How to Make a Recharge,title_only,title,,,How to Make a Recharge,22,5,YES,Extract article title only.,NOT_RUN
+Q034_title_category_01,Q034,How long does a refund take?,Billing,KB002,How to Make a Recharge,title_category,title+category,,,"Title: How to Make a Recharge
+Category: Recharge",48,10,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q034_full_article_01,Q034,How long does a refund take?,Billing,KB002,How to Make a Recharge,full_article,title+category+article_text,,,"Title: How to Make a Recharge
+Category: Recharge
+Article: Guidance for resolving how to make a recharge. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",225,42,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q034_chunked_article_01,Q034,How long does a refund take?,Billing,KB002,How to Make a Recharge,chunked_article,title+category+article_text_chunks,1,2,"Title: How to Make a Recharge
+Category: Recharge
+Chunk: Guidance for resolving how to make a recharge. Verify the subscriber account, review the relevant policy, explain the av",176,34,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q034_chunked_article_02,Q034,How long does a refund take?,Billing,KB002,How to Make a Recharge,chunked_article,title+category+article_text_chunks,2,2,"Title: How to Make a Recharge
+Category: Recharge
+Chunk: licy, explain the available options, and document the action taken.",123,25,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q035_title_only_01,Q035,Can I use my plan while travelling?,Roaming,KB003,Changing Your Subscription Plan,title_only,title,,,Changing Your Subscription Plan,31,4,YES,Extract article title only.,NOT_RUN
+Q035_title_category_01,Q035,Can I use my plan while travelling?,Roaming,KB003,Changing Your Subscription Plan,title_category,title+category,,,"Title: Changing Your Subscription Plan
+Category: Plan Change",60,10,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q035_full_article_01,Q035,Can I use my plan while travelling?,Roaming,KB003,Changing Your Subscription Plan,full_article,title+category+article_text,,,"Title: Changing Your Subscription Plan
+Category: Plan Change
+Article: Guidance for resolving changing your subscription plan. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",246,41,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q035_chunked_article_01,Q035,Can I use my plan while travelling?,Roaming,KB003,Changing Your Subscription Plan,chunked_article,title+category+article_text_chunks,1,2,"Title: Changing Your Subscription Plan
+Category: Plan Change
+Chunk: Guidance for resolving changing your subscription plan. Verify the subscriber account, review the relevant policy, expla",188,31,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q035_chunked_article_02,Q035,Can I use my plan while travelling?,Roaming,KB003,Changing Your Subscription Plan,chunked_article,title+category+article_text_chunks,2,2,"Title: Changing Your Subscription Plan
+Category: Plan Change
+Chunk: levant policy, explain the available options, and document the action taken.",144,26,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q036_title_only_01,Q036,How can I block unwanted services?,Account,KB004,Troubleshooting Slow Internet,title_only,title,,,Troubleshooting Slow Internet,29,3,YES,Extract article title only.,NOT_RUN
+Q036_title_category_01,Q036,How can I block unwanted services?,Account,KB004,Troubleshooting Slow Internet,title_category,title+category,,,"Title: Troubleshooting Slow Internet
+Category: Network",54,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q036_full_article_01,Q036,How can I block unwanted services?,Account,KB004,Troubleshooting Slow Internet,full_article,title+category+article_text,,,"Title: Troubleshooting Slow Internet
+Category: Network
+Article: Guidance for resolving troubleshooting slow internet. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",238,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q036_chunked_article_01,Q036,How can I block unwanted services?,Account,KB004,Troubleshooting Slow Internet,chunked_article,title+category+article_text_chunks,1,2,"Title: Troubleshooting Slow Internet
+Category: Network
+Chunk: Guidance for resolving troubleshooting slow internet. Verify the subscriber account, review the relevant policy, explain",182,28,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q036_chunked_article_02,Q036,How can I block unwanted services?,Account,KB004,Troubleshooting Slow Internet,chunked_article,title+category+article_text_chunks,2,2,"Title: Troubleshooting Slow Internet
+Category: Network
+Chunk: vant policy, explain the available options, and document the action taken.",136,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q037_title_only_01,Q037,What should I do if the app crashes?,Technical,KB005,Resetting Account Password,title_only,title,,,Resetting Account Password,26,3,YES,Extract article title only.,NOT_RUN
+Q037_title_category_01,Q037,What should I do if the app crashes?,Technical,KB005,Resetting Account Password,title_category,title+category,,,"Title: Resetting Account Password
+Category: Account Access",58,9,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q037_full_article_01,Q037,What should I do if the app crashes?,Technical,KB005,Resetting Account Password,full_article,title+category+article_text,,,"Title: Resetting Account Password
+Category: Account Access
+Article: Guidance for resolving resetting account password. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",239,39,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q037_chunked_article_01,Q037,What should I do if the app crashes?,Technical,KB005,Resetting Account Password,chunked_article,title+category+article_text_chunks,1,2,"Title: Resetting Account Password
+Category: Account Access
+Chunk: Guidance for resolving resetting account password. Verify the subscriber account, review the relevant policy, explain th",186,30,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q037_chunked_article_02,Q037,What should I do if the app crashes?,Technical,KB005,Resetting Account Password,chunked_article,title+category+article_text_chunks,2,2,"Title: Resetting Account Password
+Category: Account Access
+Chunk: t policy, explain the available options, and document the action taken.",137,25,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q038_title_only_01,Q038,How do I reactivate an inactive account?,Activation,KB006,Checking Data Balance,title_only,title,,,Checking Data Balance,21,3,YES,Extract article title only.,NOT_RUN
+Q038_title_category_01,Q038,How do I reactivate an inactive account?,Activation,KB006,Checking Data Balance,title_category,title+category,,,"Title: Checking Data Balance
+Category: Data Usage",49,9,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q038_full_article_01,Q038,How do I reactivate an inactive account?,Activation,KB006,Checking Data Balance,full_article,title+category+article_text,,,"Title: Checking Data Balance
+Category: Data Usage
+Article: Guidance for resolving checking data balance. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",225,39,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q038_chunked_article_01,Q038,How do I reactivate an inactive account?,Activation,KB006,Checking Data Balance,chunked_article,title+category+article_text_chunks,1,2,"Title: Checking Data Balance
+Category: Data Usage
+Chunk: Guidance for resolving checking data balance. Verify the subscriber account, review the relevant policy, explain the ava",177,31,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q038_chunked_article_02,Q038,How do I reactivate an inactive account?,Activation,KB006,Checking Data Balance,chunked_article,title+category+article_text_chunks,2,2,"Title: Checking Data Balance
+Category: Data Usage
+Chunk: icy, explain the available options, and document the action taken.",123,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q039_title_only_01,Q039,Can I upgrade or downgrade my plan?,Plan Change,KB007,International Roaming Basics,title_only,title,,,International Roaming Basics,28,3,YES,Extract article title only.,NOT_RUN
+Q039_title_category_01,Q039,Can I upgrade or downgrade my plan?,Plan Change,KB007,International Roaming Basics,title_category,title+category,,,"Title: International Roaming Basics
+Category: Roaming",53,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q039_full_article_01,Q039,Can I upgrade or downgrade my plan?,Plan Change,KB007,International Roaming Basics,full_article,title+category+article_text,,,"Title: International Roaming Basics
+Category: Roaming
+Article: Guidance for resolving international roaming basics. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",236,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q039_chunked_article_01,Q039,Can I upgrade or downgrade my plan?,Plan Change,KB007,International Roaming Basics,chunked_article,title+category+article_text_chunks,1,2,"Title: International Roaming Basics
+Category: Roaming
+Chunk: Guidance for resolving international roaming basics. Verify the subscriber account, review the relevant policy, explain ",181,28,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q039_chunked_article_02,Q039,Can I upgrade or downgrade my plan?,Plan Change,KB007,International Roaming Basics,chunked_article,title+category+article_text_chunks,2,2,"Title: International Roaming Basics
+Category: Roaming
+Chunk: ant policy, explain the available options, and document the action taken.",134,24,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q040_title_only_01,Q040,How can I track an open ticket?,Support,KB008,Updating Contact Details,title_only,title,,,Updating Contact Details,24,3,YES,Extract article title only.,NOT_RUN
+Q040_title_category_01,Q040,How can I track an open ticket?,Support,KB008,Updating Contact Details,title_category,title+category,,,"Title: Updating Contact Details
+Category: Account",49,8,YES,Extract title and category; compact but limited detail.,NOT_RUN
+Q040_full_article_01,Q040,How can I track an open ticket?,Support,KB008,Updating Contact Details,full_article,title+category+article_text,,,"Title: Updating Contact Details
+Category: Account
+Article: Guidance for resolving updating contact details. Verify the subscriber account, review the relevant policy, explain the available options, and document the action taken.",228,38,YES,Extract the complete article text for maximum available context.,NOT_RUN
+Q040_chunked_article_01,Q040,How can I track an open ticket?,Support,KB008,Updating Contact Details,chunked_article,title+category+article_text_chunks,1,2,"Title: Updating Contact Details
+Category: Account
+Chunk: Guidance for resolving updating contact details. Verify the subscriber account, review the relevant policy, explain the ",177,29,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN
+Q040_chunked_article_02,Q040,How can I track an open ticket?,Support,KB008,Updating Contact Details,chunked_article,title+category+article_text_chunks,2,2,"Title: Updating Contact Details
+Category: Account
+Chunk: policy, explain the available options, and document the action taken.",126,23,YES,Extract article text as overlapping 120-character chunks with 20-character overlap.,NOT_RUN

@@ -1,0 +1,169 @@
+{
+    "project": "subscriber_support",
+    "config_version": "1.0",
+    "purpose": "Define a repeatable quality evaluation for knowledge-base extraction used by the subscriber-support RAG workflow.",
+    "source_data": {
+        "articles_file": "kb_articles.csv",
+        "questions_file": "kb_questions.csv",
+        "article_id_column": "article_id",
+        "article_title_column": "title",
+        "article_category_column": "category",
+        "article_text_column": "article_text",
+        "question_id_column": "question_id",
+        "question_text_column": "question_text",
+        "question_category_column": "category",
+        "reference_article_id_column": "suggested_article_id",
+        "source_dataset_note": "The supplied README identifies 16 knowledge-base articles and 40 knowledge-base questions. The records are synthetic practice/testing data."
+    },
+    "extraction_strategies": [
+        {
+            "strategy_id": "title_only",
+            "description": "Extract the article title only.",
+            "expected_tradeoff": "Lowest context volume; may omit the information needed to answer a question."
+        },
+        {
+            "strategy_id": "title_category",
+            "description": "Extract article title and category.",
+            "expected_tradeoff": "Adds topical metadata while keeping context compact; article instructions/details remain unavailable."
+        },
+        {
+            "strategy_id": "full_article",
+            "description": "Extract title, category, and complete article text.",
+            "expected_tradeoff": "Highest article-level context coverage; may use more context tokens."
+        },
+        {
+            "strategy_id": "chunked_article",
+            "description": "Extract article text in overlapping chunks.",
+            "chunking": {
+                "chunk_size_characters": 120,
+                "overlap_characters": 20
+            },
+            "expected_tradeoff": "Can limit per-result context size while preserving local passages; may split information across chunks."
+        }
+    ],
+    "quality_checks": [
+        {
+            "check_id": "Q01",
+            "name": "reference_article_match",
+            "description": "Check whether the extracted article_id matches the question's suggested_article_id.",
+            "pass_condition": "extracted_article_id equals suggested_article_id",
+            "severity": "high"
+        },
+        {
+            "check_id": "Q02",
+            "name": "non_empty_extraction",
+            "description": "Check that the extracted context contains non-whitespace text.",
+            "pass_condition": "trimmed extracted_context is not empty",
+            "severity": "high"
+        },
+        {
+            "check_id": "Q03",
+            "name": "required_metadata",
+            "description": "Check that article_id, title, and category are available for the extracted article.",
+            "pass_condition": "all configured metadata fields are present and non-empty",
+            "severity": "medium"
+        },
+        {
+            "check_id": "Q04",
+            "name": "article_text_coverage",
+            "description": "For full-article extraction, check that the extracted article text matches the source article_text after whitespace normalization.",
+            "pass_condition": "normalized extracted article text equals normalized source article_text",
+            "severity": "high"
+        },
+        {
+            "check_id": "Q05",
+            "name": "chunk_coverage",
+            "description": "For chunked extraction, check that chunks collectively cover the source article text in source order.",
+            "pass_condition": "reconstructed chunk coverage contains the complete source article text without missing characters",
+            "severity": "high"
+        },
+        {
+            "check_id": "Q06",
+            "name": "duplicate_chunk_check",
+            "description": "Identify identical duplicate chunks within the same article extraction.",
+            "pass_condition": "no identical duplicate chunk payloads",
+            "severity": "low"
+        },
+        {
+            "check_id": "Q07",
+            "name": "context_size_measurement",
+            "description": "Record extracted context characters and approximate token count for each strategy.",
+            "pass_condition": "context character count is accurate; token count is labelled approximate unless measured with the deployed model tokenizer",
+            "severity": "medium"
+        },
+        {
+            "check_id": "Q08",
+            "name": "source_grounding",
+            "description": "Confirm that every extracted passage originates from the referenced kb_articles.csv record.",
+            "pass_condition": "extracted text is traceable to the source article",
+            "severity": "high"
+        }
+    ],
+    "evaluation_metrics": {
+        "article_match_rate": {
+            "formula": "matching_reference_article_rows / evaluated_question_rows",
+            "unit": "ratio"
+        },
+        "extraction_completeness": {
+            "formula": "source_article_characters_covered / source_article_characters",
+            "unit": "ratio",
+            "note": "For chunked extraction, calculate coverage over the union of source character spans so overlapping characters are not double-counted."
+        },
+        "non_empty_extraction_rate": {
+            "formula": "rows_with_non_empty_context / evaluated_rows",
+            "unit": "ratio"
+        },
+        "metadata_completeness_rate": {
+            "formula": "rows_with_all_required_metadata / evaluated_rows",
+            "unit": "ratio"
+        },
+        "average_context_characters": {
+            "formula": "sum(context_characters) / evaluated_rows",
+            "unit": "characters"
+        },
+        "average_approximate_tokens": {
+            "formula": "sum(approx_token_count) / evaluated_rows",
+            "unit": "approximate tokens"
+        },
+        "duplicate_chunk_rate": {
+            "formula": "duplicate_chunks / total_chunks",
+            "unit": "ratio",
+            "note": "Only applicable to chunked_article."
+        }
+    },
+    "acceptance_thresholds": {
+        "article_match_rate_min": 1.0,
+        "non_empty_extraction_rate_min": 1.0,
+        "metadata_completeness_rate_min": 1.0,
+        "extraction_completeness_min_full_article": 1.0,
+        "extraction_completeness_min_chunked_article": 1.0,
+        "note": "These are proposed validation thresholds, not observed results or externally certified standards."
+    },
+    "evaluation_output": {
+        "recommended_output_file": "extraction_quality_results.csv",
+        "row_granularity": "one row per question and extraction strategy; optionally include one row per chunk for chunk-level diagnostics",
+        "fields": [
+            "question_id",
+            "reference_article_id",
+            "extraction_strategy",
+            "extracted_article_id",
+            "context_characters",
+            "approx_token_count",
+            "article_match",
+            "non_empty_extraction",
+            "metadata_complete",
+            "extraction_completeness",
+            "source_grounded",
+            "duplicate_chunk_count",
+            "quality_pass",
+            "failure_reasons"
+        ]
+    },
+    "limitations": [
+        "This file defines evaluation rules; it does not contain measured quality scores.",
+        "The supplied knowledge-base article text is short and generic, so passing extraction checks does not establish that an answer is factually sufficient for a real subscriber.",
+        "The suggested_article_id field is treated as the dataset's reference label; this configuration does not independently validate whether that label is semantically correct.",
+        "Approximate token counts must not be reported as exact model-token counts.",
+        "The proposed thresholds should be reviewed before use in production."
+    ]
+}
